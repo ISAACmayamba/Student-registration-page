@@ -1,0 +1,112 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #0a0f1e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 199vh;
+    margin: 0;
+    color: #e0e0e0;
+}
+
+.container {
+    background: #111827;
+    padding: 2.5rem 2rem;
+    width: 380px;
+    border-radius: 16px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.7), 0 0 0 1px #2563eb33;
+    transition: box-shadow 0.3s ease;
+}
+
+.container:hover {
+    box-shadow: 0 20px 35px rgba(37, 99, 235, 0.2), 0 0 0 1px #2563eb66;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 1.8rem;
+    color: #ffffff;
+    font-weight: 500;
+    letter-spacing: 1px;
+    border-bottom: 2px solid #2563eb;
+    padding-bottom: 0.8rem;
+}
+
+.logo {
+    width: 100%;
+    max-width: 150px;
+    display: block;
+    margin: 0 auto 2rem;
+    border-radius: 8px;
+}
+
+label {
+    display: block;
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    color: #9ca3af;
+    font-weight: 500;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px 10px;
+    margin-top: 5px;
+    background: #1f2937;
+    border: 1px solid #374151;
+    border-radius: 8px;
+    color: #f3f4f6;
+    font-size: 1rem;
+    box-sizing: border-box;
+    transition: border 0.2s, box-shadow 0.2s;
+    margin-bottom: 1rem;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px #2563eb40;
+}
+
+input::placeholder {
+    color: #6b7280;
+    font-style: italic;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 2rem;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s, box-shadow 0.2s;
+}
+
+button:hover {
+    background: #1d4ed8;
+    box-shadow: 0 5px 15px #2563eb80;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+#message {
+    margin-top: 1.2rem;
+    text-align: center;
+    font-weight: 500;
+    min-height: 1.5rem;
+}
+
+#message.success {
+    color: #34d399;
+}
+
+#message.error {
+    color: #f87171;
+}
